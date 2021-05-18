@@ -3,18 +3,24 @@ A brief overview of the scope for each seperate module. More detailed technical 
 ### Core
 
 - Facilitates communication between the modules
+- Handles (almost) whole state of the application
 - Handles database access and permission checks
-- Can take direct commands from the REST API
+- Process commands from internal IPC API
+
+### REST
+
+- Custom component that handles REST calls
+- Converts REST calls into standard IPC calls
 
 ### Cloud modules
 
-- Responsible communications to the provider's services
-- Each instance is dedicated to a specific cloud provider
+- Responsible for communicating with cloud provider (provision service) specific APIs
+- Each modue is dedicated for specific cloud provider
 - Controls the remote VM's / container's startup, shutdown and configuration
 
 ### Service modules
 
 - Controls the server software inside the remote VM / container
-- Each instance is dedicated to a specific type of server
-- Server-specific data is located inside these modules
-- Listens for and responds to communications from users
+- Each instance is dedicated to a specific type of service (game server, http server, etc.)
+- Components are stateless and query their state from the core
+- Listens for and responds to communications from (game) clients and (game) servers
