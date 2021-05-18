@@ -1,4 +1,4 @@
-A brief overview of the scope for each seperate module. More detailed technical documentation will be found in dedicated files for each component.
+A brief overview of the scope for each seperate module. More detailed technical documentation will be found in dedicated files for each component as the planning progresses.
 
 ### Core
 
@@ -15,7 +15,7 @@ A brief overview of the scope for each seperate module. More detailed technical 
 ### Cloud modules
 
 - Responsible for communicating with the cloud provider (provision service) specific APIs
-- Each modue is dedicated to a specific cloud provider
+- Each module is dedicated to a specific cloud provider's infrastructure
 - Controls the remote VM's / container's startup, shutdown and configuration
 
 ### Service modules
