@@ -3,5 +3,49 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_j30xgLfxEeusSrbakmCrlA">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Interaction" xmi:id="_9ce3gLfxEeusSrbakmCrlA" name="Interaction2"/>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_9ce3gLfxEeusSrbakmCrlA" name="Automatic service start without authentication">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_otOIQLfzEeu6mtOfaboemw" name="(game) client" coveredBy="_3Uh6cLf0Eeu6mtOfaboemw _3V2JEbf0Eeu6mtOfaboemw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_W_VUwLf0Eeu6mtOfaboemw" name="service module trigger" coveredBy="_3UihgLf0Eeu6mtOfaboemw _G_CrgLf1Eeu6mtOfaboemw _8-EOcbf3Eeu6mtOfaboemw _3V2JELf0Eeu6mtOfaboemw _G_pIcbf1Eeu6mtOfaboemw _3VtmMLf0Eeu6mtOfaboemw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_dAp-ALf0Eeu6mtOfaboemw" name="core" coveredBy="_G_Crgbf1Eeu6mtOfaboemw _tfvKILf1Eeu6mtOfaboemw _8-EOcLf3Eeu6mtOfaboemw _tgUY8Lf1Eeu6mtOfaboemw _zSHjALf2Eeu6mtOfaboemw _aPyG8Lf2Eeu6mtOfaboemw _zSpugLf2Eeu6mtOfaboemw _HzTvILf3Eeu6mtOfaboemw _G_pIcLf1Eeu6mtOfaboemw _G_jB0Lf1Eeu6mtOfaboemw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_e5croLf0Eeu6mtOfaboemw" name="service module backend" coveredBy="_zSHjAbf2Eeu6mtOfaboemw _zSpHcbf2Eeu6mtOfaboemw _zSmrMLf2Eeu6mtOfaboemw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_plkQELf0Eeu6mtOfaboemw" name="DNS configurator" coveredBy="_aPyG8bf2Eeu6mtOfaboemw _HzTIELf3Eeu6mtOfaboemw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_vm9KwLf0Eeu6mtOfaboemw" name="cloud module" coveredBy="_tfvKIbf1Eeu6mtOfaboemw _tgTx4bf1Eeu6mtOfaboemw _tgPgcLf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3UihgLf0Eeu6mtOfaboemw" name="Message7ReceiveEvent" covered="_W_VUwLf0Eeu6mtOfaboemw" message="_3Uca4Lf0Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_3VtmMLf0Eeu6mtOfaboemw" name="BehaviorExecutionSpecification10" covered="_W_VUwLf0Eeu6mtOfaboemw" finish="_3V2JELf0Eeu6mtOfaboemw" start="_3UihgLf0Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3Uh6cLf0Eeu6mtOfaboemw" name="Message7SendEvent" covered="_otOIQLfzEeu6mtOfaboemw" message="_3Uca4Lf0Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G_Crgbf1Eeu6mtOfaboemw" name="Message14ReceiveEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_G_CEcLf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_G_jB0Lf1Eeu6mtOfaboemw" name="BehaviorExecutionSpecification17" covered="_dAp-ALf0Eeu6mtOfaboemw" finish="_G_pIcLf1Eeu6mtOfaboemw" start="_G_Crgbf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G_CrgLf1Eeu6mtOfaboemw" name="Message14SendEvent" covered="_W_VUwLf0Eeu6mtOfaboemw" message="_G_CEcLf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tfvKILf1Eeu6mtOfaboemw" name="Message21SendEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_tft8ALf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tfvKIbf1Eeu6mtOfaboemw" name="Message21ReceiveEvent" covered="_vm9KwLf0Eeu6mtOfaboemw" message="_tft8ALf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_tgPgcLf1Eeu6mtOfaboemw" name="BehaviorExecutionSpecification24" covered="_vm9KwLf0Eeu6mtOfaboemw" finish="_tgTx4bf1Eeu6mtOfaboemw" start="_tfvKIbf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_8-EOcLf3Eeu6mtOfaboemw" name="Message41SendEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_8-DnYLf3Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tgTx4bf1Eeu6mtOfaboemw" name="Message26SendEvent" covered="_vm9KwLf0Eeu6mtOfaboemw" message="_tgTx4Lf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_8-EOcbf3Eeu6mtOfaboemw" name="Message41ReceiveEvent" covered="_W_VUwLf0Eeu6mtOfaboemw" message="_8-DnYLf3Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_tgUY8Lf1Eeu6mtOfaboemw" name="Message26ReceiveEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_tgTx4Lf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zSHjALf2Eeu6mtOfaboemw" name="Message34SendEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_zSG78Lf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zSHjAbf2Eeu6mtOfaboemw" name="Message34ReceiveEvent" covered="_e5croLf0Eeu6mtOfaboemw" message="_zSG78Lf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_zSmrMLf2Eeu6mtOfaboemw" name="BehaviorExecutionSpecification37" covered="_e5croLf0Eeu6mtOfaboemw" finish="_zSpHcbf2Eeu6mtOfaboemw" start="_zSHjAbf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_aPyG8Lf2Eeu6mtOfaboemw" name="Message28SendEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_aPxf4Lf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_aPyG8bf2Eeu6mtOfaboemw" name="Message28ReceiveEvent" covered="_plkQELf0Eeu6mtOfaboemw" message="_aPxf4Lf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zSpHcbf2Eeu6mtOfaboemw" name="Message39SendEvent" covered="_e5croLf0Eeu6mtOfaboemw" message="_zSpHcLf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zSpugLf2Eeu6mtOfaboemw" name="Message39ReceiveEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_zSpHcLf2Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_HzTIELf3Eeu6mtOfaboemw" name="Message38SendEvent" covered="_plkQELf0Eeu6mtOfaboemw" message="_HzShALf3Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_HzTvILf3Eeu6mtOfaboemw" name="Message38ReceiveEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_HzShALf3Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G_pIcLf1Eeu6mtOfaboemw" name="Message19SendEvent" covered="_dAp-ALf0Eeu6mtOfaboemw" message="_G_ohYLf1Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3V2JELf0Eeu6mtOfaboemw" name="Message12SendEvent" covered="_W_VUwLf0Eeu6mtOfaboemw" message="_3V1iALf0Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_3V2JEbf0Eeu6mtOfaboemw" name="Message12ReceiveEvent" covered="_otOIQLfzEeu6mtOfaboemw" message="_3V1iALf0Eeu6mtOfaboemw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G_pIcbf1Eeu6mtOfaboemw" name="Message19ReceiveEvent" covered="_W_VUwLf0Eeu6mtOfaboemw" message="_G_ohYLf1Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_3Uca4Lf0Eeu6mtOfaboemw" name="Send connection request" receiveEvent="_3UihgLf0Eeu6mtOfaboemw" sendEvent="_3Uh6cLf0Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_3V1iALf0Eeu6mtOfaboemw" name="Inform user to restart connection" messageSort="reply" receiveEvent="_3V2JEbf0Eeu6mtOfaboemw" sendEvent="_3V2JELf0Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_G_CEcLf1Eeu6mtOfaboemw" name="Start request" receiveEvent="_G_Crgbf1Eeu6mtOfaboemw" sendEvent="_G_CrgLf1Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_G_ohYLf1Eeu6mtOfaboemw" name="Respond status &quot;service started&quot;" messageSort="reply" receiveEvent="_G_pIcbf1Eeu6mtOfaboemw" sendEvent="_G_pIcLf1Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_tft8ALf1Eeu6mtOfaboemw" name="Start request" receiveEvent="_tfvKIbf1Eeu6mtOfaboemw" sendEvent="_tfvKILf1Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_tgTx4Lf1Eeu6mtOfaboemw" name="Startup complete (server details)" messageSort="reply" receiveEvent="_tgUY8Lf1Eeu6mtOfaboemw" sendEvent="_tgTx4bf1Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_aPxf4Lf2Eeu6mtOfaboemw" name="Reconfigure DNS" messageSort="asynchCall" receiveEvent="_aPyG8bf2Eeu6mtOfaboemw" sendEvent="_aPyG8Lf2Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_zSG78Lf2Eeu6mtOfaboemw" name="Inform about service creation" receiveEvent="_zSHjAbf2Eeu6mtOfaboemw" sendEvent="_zSHjALf2Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_zSpHcLf2Eeu6mtOfaboemw" name="Service configured" messageSort="reply" receiveEvent="_zSpugLf2Eeu6mtOfaboemw" sendEvent="_zSpHcbf2Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_HzShALf3Eeu6mtOfaboemw" name="DNS reconfigured" messageSort="reply" receiveEvent="_HzTvILf3Eeu6mtOfaboemw" sendEvent="_HzTIELf3Eeu6mtOfaboemw"/>
+    <message xmi:type="uml:Message" xmi:id="_8-DnYLf3Eeu6mtOfaboemw" name="Respond status &quot;server started&quot;" messageSort="reply" receiveEvent="_8-EOcbf3Eeu6mtOfaboemw" sendEvent="_8-EOcLf3Eeu6mtOfaboemw"/>
+  </packagedElement>
 </uml:Model>

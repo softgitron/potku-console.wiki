@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <notation:Diagram xmi:id="_coPyILgBEeu9UdWSmrEhMw" type="PapyrusUMLSequenceDiagram" name="Sequence Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_coPyIbgBEeu9UdWSmrEhMw" type="Interaction_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_coPyIrgBEeu9UdWSmrEhMw" type="Interaction_NameLabel"/>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_coPyI7gBEeu9UdWSmrEhMw" type="Interaction_SubfragmentCompartment">
+        <children xmi:type="notation:Shape" xmi:id="__huScLgBEeu9UdWSmrEhMw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="__hu5gLgBEeu9UdWSmrEhMw" type="Lifeline_NameLabel"/>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#__hqBALgBEeu9UdWSmrEhMw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__huScbgBEeu9UdWSmrEhMw" x="33" y="10" height="788"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_EIbX0LgCEeu9UdWSmrEhMw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EIb-4LgCEeu9UdWSmrEhMw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_PPYeILgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_PPYeIrgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_PPYeI7gCEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_PPWo8LgCEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_PPYeIbgCEeu9UdWSmrEhMw" x="40" y="33" width="20" height="380"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_EIXGYLgCEeu9UdWSmrEhMw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EIbX0bgCEeu9UdWSmrEhMw" x="352" y="10" height="788"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_FeS-kLgCEeu9UdWSmrEhMw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_FeTloLgCEeu9UdWSmrEhMw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_b7bS8bgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_b7b6ALgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_b7b6AbgCEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_b7ar4LgCEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_b7bS8rgCEeu9UdWSmrEhMw" x="40" y="67" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_s_OLIbgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_s_OyMLgCEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_s_OyMbgCEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_s_NkELgCEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s_OLIrgCEeu9UdWSmrEhMw" x="40" y="187" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_BaShILgDEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_BaShIrgDEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BaShI7gDEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_BaR6ELgDEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BaShIbgDEeu9UdWSmrEhMw" x="40" y="307" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_gl2TUbgFEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_gl26YLgFEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_gl26YbgFEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_gl1sQLgFEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gl2TUrgFEeu9UdWSmrEhMw" x="40" y="527" width="20" height="100"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_FeOtILgCEeu9UdWSmrEhMw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FeS-kbgCEeu9UdWSmrEhMw" x="873" y="10" height="788"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_U1qUsLgDEeu9UdWSmrEhMw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_U1qUsrgDEeu9UdWSmrEhMw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_x23kobgEEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_x24LsLgEEeu9UdWSmrEhMw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_x24LsbgEEeu9UdWSmrEhMw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_x229kLgEEeu9UdWSmrEhMw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_x23korgEEeu9UdWSmrEhMw" x="81" y="487" width="20" height="140"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_U1dgYLgDEeu9UdWSmrEhMw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U1qUsbgDEeu9UdWSmrEhMw" x="674" y="10" width="182" height="788"/>
+        </children>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_coPyJLgBEeu9UdWSmrEhMw"/>
+      </children>
+      <element xmi:type="uml:Interaction" href="Cloud%20sequences.uml#_coFaELgBEeu9UdWSmrEhMw"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_coPyJbgBEeu9UdWSmrEhMw" y="180"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_coPyJrgBEeu9UdWSmrEhMw" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_coPyJ7gBEeu9UdWSmrEhMw"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_coPyKLgBEeu9UdWSmrEhMw" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+      <owner xmi:type="uml:Model" href="Cloud%20sequences.uml#_cnYPcLgBEeu9UdWSmrEhMw"/>
+    </styles>
+    <element xmi:type="uml:Interaction" href="Cloud%20sequences.uml#_coFaELgBEeu9UdWSmrEhMw"/>
+    <edges xmi:type="notation:Connector" xmi:id="_PPFjMLgCEeu9UdWSmrEhMw" type="Message_SynchEdge" source="__huScLgBEeu9UdWSmrEhMw" target="_EIbX0LgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_PPGKQLgCEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_PPGKQbgCEeu9UdWSmrEhMw" x="-16" y="27"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_PPGKQrgCEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_PPGKQ7gCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_PPFjMbgCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_PPADoLgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_PPFjMrgCEeu9UdWSmrEhMw" points="[0, 0, -299, 0]$[299, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PPP7QLgCEeu9UdWSmrEhMw" id="(0.5,0.03426395939086294)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PPQiULgCEeu9UdWSmrEhMw" id="(0.5,0.03426395939086294)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_PPcvkLgCEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_EIbX0LgCEeu9UdWSmrEhMw" target="__huScLgBEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_PPcvk7gCEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_PPcvlLgCEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_PPcvlbgCEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_PPcvlrgCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_PPcvkbgCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_PPbhcLgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_PPcvkrgCEeu9UdWSmrEhMw" points="[0, 0, 299, 0]$[-299, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PPfL0LgCEeu9UdWSmrEhMw" id="(0.5,0.516497461928934)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PPfL0bgCEeu9UdWSmrEhMw" id="(0.5,0.516497461928934)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_b7LbULgCEeu9UdWSmrEhMw" type="Message_SynchEdge" source="_EIbX0LgCEeu9UdWSmrEhMw" target="_FeS-kLgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_b7LbU7gCEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b7LbVLgCEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_b7LbVbgCEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b7LbVrgCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_b7LbUbgCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_b7Gi0LgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_b7LbUrgCEeu9UdWSmrEhMw" points="[-12, -14, -313, -30]$[301, 16, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b7VMULgCEeu9UdWSmrEhMw" id="(0.5,0.08540175060515375)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b7VMUbgCEeu9UdWSmrEhMw" id="(0.5,0.08508466489746135)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_b7eWQrgCEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_FeS-kLgCEeu9UdWSmrEhMw" target="_EIbX0LgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_b7e9ULgCEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b7e9UbgCEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_b7e9UrgCEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b7e9U7gCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_b7eWQ7gCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_b7dvMLgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_b7eWRLgCEeu9UdWSmrEhMw" points="[0, 0, 301, 0]$[-316, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b7gygLgCEeu9UdWSmrEhMw" id="(0.5,0.16127988719369546)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b7gygbgCEeu9UdWSmrEhMw" id="(0.5,0.16188093025156014)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_s-7QMLgCEeu9UdWSmrEhMw" type="Message_SynchEdge" source="_EIbX0LgCEeu9UdWSmrEhMw" target="_FeS-kLgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_s-7QM7gCEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_s-7QNLgCEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_s-7QNbgCEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_s-7QNrgCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_s-7QMbgCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_s-1JkLgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s-7QMrgCEeu9UdWSmrEhMw" points="[-15, -14, -316, -120]$[301, 106, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s_HdcLgCEeu9UdWSmrEhMw" id="(0.5,0.23836010989796647)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s_HdcbgCEeu9UdWSmrEhMw" id="(0.5,0.23747510948992945)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_s_QnYLgCEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_FeS-kLgCEeu9UdWSmrEhMw" target="_EIbX0LgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_s_QnY7gCEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_s_QnZLgCEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_s_QnZbgCEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_s_QnZrgCEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_s_QnYbgCEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_s_QAULgCEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_s_QnYrgCEeu9UdWSmrEhMw" points="[0, 0, 301, 0]$[-316, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s_R1gLgCEeu9UdWSmrEhMw" id="(0.5,0.31367033178616355)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_s_R1gbgCEeu9UdWSmrEhMw" id="(0.5,0.31483928954437274)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_BZ9xALgDEeu9UdWSmrEhMw" type="Message_SynchEdge" source="_EIbX0LgCEeu9UdWSmrEhMw" target="_FeS-kLgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_BZ9xA7gDEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_BZ9xBLgDEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_BZ-YELgDEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_BZ-YEbgDEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_BZ9xAbgDEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_BZ4RcLgDEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BZ9xArgDEeu9UdWSmrEhMw" points="[-15, -9, -316, -150]$[301, 141, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BaKlULgDEeu9UdWSmrEhMw" id="(0.5,0.3913184691907792)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BaKlUbgDEeu9UdWSmrEhMw" id="(0.5,0.38986555408239754)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_BaUWULgDEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_FeS-kLgCEeu9UdWSmrEhMw" target="_EIbX0LgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_BaUWU7gDEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_BaUWVLgDEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_BaUWVbgDEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_BaUWVrgDEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_BaUWUbgDEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_BaTvQLgDEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BaUWUrgDEeu9UdWSmrEhMw" points="[0, 0, 301, 0]$[-316, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BaWLgLgDEeu9UdWSmrEhMw" id="(0.5,0.46606077637863147)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BaWLgbgDEeu9UdWSmrEhMw" id="(0.5,0.46779764883718555)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_x2jbkLgEEeu9UdWSmrEhMw" type="Message_SynchEdge" source="__huScLgBEeu9UdWSmrEhMw" target="_U1qUsLgDEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_x2jbk7gEEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_x2jblLgEEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_x2jblbgEEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_x2jblrgEEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_x2jbkbgEEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_x2dU8LgEEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_x2jbkrgEEeu9UdWSmrEhMw" points="[0, 0, -1260, 0]$[1260, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_x2vo0LgEEeu9UdWSmrEhMw" id="(0.5,0.618020304568528)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_x2vo0bgEEeu9UdWSmrEhMw" id="(0.5,0.618020304568528)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_x25Z0rgEEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_U1qUsLgDEeu9UdWSmrEhMw" target="__huScLgBEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_x25Z1bgEEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_x25Z1rgEEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_x25Z17gEEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_x25Z2LgEEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_x25Z07gEEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_x24ywLgEEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_x25Z1LgEEeu9UdWSmrEhMw" points="[0, 0, 1260, 0]$[-1260, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_x26n8LgEEeu9UdWSmrEhMw" id="(0.5,0.7956852791878173)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_x26n8bgEEeu9UdWSmrEhMw" id="(0.5,0.7956852791878173)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_gld40LgFEeu9UdWSmrEhMw" type="Message_SynchEdge" source="_U1qUsLgDEeu9UdWSmrEhMw" target="_FeS-kLgCEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_glef4LgFEeu9UdWSmrEhMw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_glef4bgFEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_glef4rgFEeu9UdWSmrEhMw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_glef47gFEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_gld40bgFEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_glMzELgFEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gld40rgFEeu9UdWSmrEhMw" points="[0, 0, -237, 0]$[237, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gluXgLgFEeu9UdWSmrEhMw" id="(0.5,0.6687817258883249)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gluXgbgFEeu9UdWSmrEhMw" id="(0.5,0.6687817258883249)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_gl4vkLgFEeu9UdWSmrEhMw" type="Message_ReplyEdge" source="_FeS-kLgCEeu9UdWSmrEhMw" target="_U1qUsLgDEeu9UdWSmrEhMw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_gl4vk7gFEeu9UdWSmrEhMw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_gl4vlLgFEeu9UdWSmrEhMw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_gl4vlbgFEeu9UdWSmrEhMw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_gl4vlrgFEeu9UdWSmrEhMw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_gl4vkbgFEeu9UdWSmrEhMw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_gl4IgLgFEeu9UdWSmrEhMw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gl4vkrgFEeu9UdWSmrEhMw" points="[0, 0, 237, 0]$[-237, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gl59sLgFEeu9UdWSmrEhMw" id="(0.5,0.7956852791878173)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gl59sbgFEeu9UdWSmrEhMw" id="(0.5,0.7956852791878173)"/>
+    </edges>
+  </notation:Diagram>
+  <notation:Diagram xmi:id="_q0J9kLgJEeuBQPTm2bupfw" type="PapyrusUMLSequenceDiagram" name="Start new server (VM)" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_q0J9kbgJEeuBQPTm2bupfw" type="Interaction_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_q0J9krgJEeuBQPTm2bupfw" type="Interaction_NameLabel"/>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_q0J9k7gJEeuBQPTm2bupfw" type="Interaction_SubfragmentCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_9iXJILgJEeuBQPTm2bupfw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_9iXJIrgJEeuBQPTm2bupfw" type="Lifeline_NameLabel"/>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_9iUs4LgJEeuBQPTm2bupfw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9iXJIbgJEeuBQPTm2bupfw" x="48" y="10" height="1008"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_AvRxELgKEeuBQPTm2bupfw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_AvRxErgKEeuBQPTm2bupfw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_SHGYgLgKEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_SHGYgrgKEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_SHGYg7gKEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_SHEjULgKEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SHGYgbgKEeuBQPTm2bupfw" x="40" y="47" width="20" height="500"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_AvOtwLgKEeuBQPTm2bupfw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AvRxEbgKEeuBQPTm2bupfw" x="514" y="10" height="1008"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_IrJbcLgKEeuBQPTm2bupfw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_IrJbcrgKEeuBQPTm2bupfw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_CH8-wbgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_CH8-w7gLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_CH8-xLgLEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_CH8XsLgLEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CH8-wrgLEeuBQPTm2bupfw" x="57" y="87" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_VMwscbgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_VMxTgLgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_VMxTgbgLEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_VMwFYLgLEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VMwscrgLEeuBQPTm2bupfw" x="57" y="207" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_lc-yobgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_lc-yo7gLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lc-ypLgLEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_lc-LkLgLEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lc-yorgLEeuBQPTm2bupfw" x="57" y="347" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_xaNZoLgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_xaNZorgLEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_xaNZo7gLEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_xaMLgLgLEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xaNZobgLEeuBQPTm2bupfw" x="57" y="487" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_nZXKULgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_nZXKUrgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_nZXKU7gMEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_nZWjQLgMEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nZXKUbgMEeuBQPTm2bupfw" x="57" y="667" width="20" height="100"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_pb638LgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_pb638rgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pb6387gMEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_pb6Q4LgMEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pb638bgMEeuBQPTm2bupfw" x="57" y="827" width="20" height="100"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_IrGYILgKEeuBQPTm2bupfw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IrJbcbgKEeuBQPTm2bupfw" x="1054" y="10" width="134" height="1008"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_NAg5MLgKEeuBQPTm2bupfw" type="Lifeline_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_NAhgQLgKEeuBQPTm2bupfw" type="Lifeline_NameLabel"/>
+          <children xmi:type="notation:Shape" xmi:id="_Y_BAorgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Y_BnsLgMEeuBQPTm2bupfw" type="BehaviorExecutionSpecification_Behavior">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Y_BnsbgMEeuBQPTm2bupfw" x="18" y="18"/>
+            </children>
+            <element xmi:type="uml:BehaviorExecutionSpecification" href="Cloud%20sequences.uml#_Y_BAoLgMEeuBQPTm2bupfw"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Y_BAo7gMEeuBQPTm2bupfw" x="60" y="633" width="20" height="280"/>
+          </children>
+          <element xmi:type="uml:Lifeline" href="Cloud%20sequences.uml#_NAd14LgKEeuBQPTm2bupfw"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NAg5MbgKEeuBQPTm2bupfw" x="894" y="10" width="140" height="1008"/>
+        </children>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q0J9lLgJEeuBQPTm2bupfw"/>
+      </children>
+      <element xmi:type="uml:Interaction" href="Cloud%20sequences.uml#_oTL1oLgJEeuBQPTm2bupfw"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q0J9lbgJEeuBQPTm2bupfw"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_q0J9lrgJEeuBQPTm2bupfw" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_q0J9l7gJEeuBQPTm2bupfw"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_q0J9mLgJEeuBQPTm2bupfw" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+      <owner xmi:type="uml:Model" href="Cloud%20sequences.uml#_cnYPcLgBEeu9UdWSmrEhMw"/>
+    </styles>
+    <element xmi:type="uml:Interaction" href="Cloud%20sequences.uml#_oTL1oLgJEeuBQPTm2bupfw"/>
+    <edges xmi:type="notation:Connector" xmi:id="_SGy2gLgKEeuBQPTm2bupfw" type="Message_SynchEdge" source="_9iXJILgJEeuBQPTm2bupfw" target="_AvRxELgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_SGzdkLgKEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_SGzdkbgKEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_SGzdkrgKEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_SGzdk7gKEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_SGy2gbgKEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_SGoecLgKEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_SGy2grgKEeuBQPTm2bupfw" points="[0, 0, -348, 0]$[348, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SG_DwLgKEeuBQPTm2bupfw" id="(0.5,0.04662698412698412)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SG_DwbgKEeuBQPTm2bupfw" id="(0.5,0.04662698412698412)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_SHLRALgKEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_AvRxELgKEeuBQPTm2bupfw" target="_9iXJILgJEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_SHLRA7gKEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_SHLRBLgKEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_SHLRBbgKEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_SHLRBrgKEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_SHLRAbgKEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_SHKC4LgKEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_SHLRArgKEeuBQPTm2bupfw" points="[0, 0, 348, 0]$[-348, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SHNtQLgKEeuBQPTm2bupfw" id="(0.5,0.5426587301587301)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SHNtQbgKEeuBQPTm2bupfw" id="(0.5,0.5426587301587301)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_CHrR8LgLEeuBQPTm2bupfw" type="Message_SynchEdge" source="_AvRxELgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_CHrR87gLEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_CHrR9LgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_CHrR9bgLEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_CHrR9rgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_CHrR8bgLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_CHmZcLgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_CHrR8rgLEeuBQPTm2bupfw" points="[-15, -4, -472, 0]$[457, -4, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CH24ILgLEeuBQPTm2bupfw" id="(0.5,0.08630952380952381)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CH24IbgLEeuBQPTm2bupfw" id="(0.5,0.08630952380952381)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_CH-z8rgLEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_AvRxELgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_CH-z9bgLEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_CH-z9rgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_CH-z97gLEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_CH-z-LgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_CH-z87gLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_CH-M4LgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_CH-z9LgLEeuBQPTm2bupfw" points="[0, 0, 457, 0]$[-472, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CIBQMLgLEeuBQPTm2bupfw" id="(0.5,0.14583333333333334)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CIBQMbgLEeuBQPTm2bupfw" id="(0.5,0.14583333333333334)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_VMe_oLgLEeuBQPTm2bupfw" type="Message_SynchEdge" source="_AvRxELgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_VMe_o7gLEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VMe_pLgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_VMe_pbgLEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VMe_prgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_VMe_obgLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_VMaHILgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VMe_orgLEeuBQPTm2bupfw" points="[-15, -3, -472, -90]$[457, 87, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VMp-wLgLEeuBQPTm2bupfw" id="(0.5,0.20535714285714285)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VMp-wbgLEeuBQPTm2bupfw" id="(0.5,0.20535714285714285)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_VMzIsLgLEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_AvRxELgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_VMzIs7gLEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VMzItLgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_VMzItbgLEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VMzItrgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_VMzIsbgLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_VMyhoLgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VMzIsrgLEeuBQPTm2bupfw" points="[0, 0, 457, 0]$[-472, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VM094LgLEeuBQPTm2bupfw" id="(0.5,0.2648809523809524)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VM094bgLEeuBQPTm2bupfw" id="(0.5,0.2648809523809524)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_lcsewLgLEeuBQPTm2bupfw" type="Message_SynchEdge" source="_AvRxELgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_lcsew7gLEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_lcsexLgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_lcsexbgLEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_lcsexrgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_lcsewbgLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_lcmYILgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lcsewrgLEeuBQPTm2bupfw" points="[-15, 13, -472, -180]$[457, 193, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lc4E8LgLEeuBQPTm2bupfw" id="(0.5,0.3442460317460317)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lc4E8bgLEeuBQPTm2bupfw" id="(0.5,0.3442460317460317)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_ldAn0rgLEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_AvRxELgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_ldAn1bgLEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ldAn1rgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_ldAn17gLEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ldAn2LgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_ldAn07gLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_ldAAwLgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ldAn1LgLEeuBQPTm2bupfw" points="[0, 0, 457, 0]$[-472, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ldCdALgLEeuBQPTm2bupfw" id="(0.5,0.4037698412698413)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ldCdAbgLEeuBQPTm2bupfw" id="(0.5,0.40376984126984133)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_xZ1mMLgLEeuBQPTm2bupfw" type="Message_SynchEdge" source="_AvRxELgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_xZ1mM7gLEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_xZ1mNLgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_xZ1mNbgLEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_xZ1mNrgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_xZ1mMbgLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_xZu4gLgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xZ1mMrgLEeuBQPTm2bupfw" points="[-15, -13, -472, -180]$[457, 167, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xaEPsLgLEeuBQPTm2bupfw" id="(0.5,0.4831349206349207)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xaEPsbgLEeuBQPTm2bupfw" id="(0.5,0.48313492063492064)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_xaPO0rgLEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_AvRxELgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_xaPO1bgLEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_xaPO1rgLEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_xaPO17gLEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_xaPO2LgLEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_xaPO07gLEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_xaOnwLgLEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xaPO1LgLEeuBQPTm2bupfw" points="[0, 0, 457, 0]$[-472, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xaRrELgLEeuBQPTm2bupfw" id="(0.5,0.5426587301587301)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xaRrEbgLEeuBQPTm2bupfw" id="(0.5,0.5426587301587301)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_Y-omILgMEeuBQPTm2bupfw" type="Message_SynchEdge" source="_9iXJILgJEeuBQPTm2bupfw" target="_NAg5MLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_Y-pNMLgMEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Y-pNMbgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_Y-pNMrgMEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Y-pNM7gMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_Y-omIbgMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_Y-h4cLgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y-omIrgMEeuBQPTm2bupfw" points="[0, 0, -1149, 0]$[1149, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y-4dwLgMEeuBQPTm2bupfw" id="(0.5,0.6220238095238095)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y-4dwbgMEeuBQPTm2bupfw" id="(0.5,0.6220238095238095)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_Y_C10rgMEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_NAg5MLgKEeuBQPTm2bupfw" target="_9iXJILgJEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_Y_C11bgMEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Y_C11rgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_Y_C117gMEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_Y_C12LgMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_Y_C107gMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_Y_COwLgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Y_C11LgMEeuBQPTm2bupfw" points="[0, 0, 1149, 0]$[-1149, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y_ErALgMEeuBQPTm2bupfw" id="(0.5,0.8998015873015873)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Y_ErAbgMEeuBQPTm2bupfw" id="(0.5,0.8998015873015873)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_nY_W4LgMEeuBQPTm2bupfw" type="Message_SynchEdge" source="_NAg5MLgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_nY_98LgMEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_nY_98bgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_nY_98rgMEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_nY_987gMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_nY_W4bgMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_nY4pMLgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_nY_W4rgMEeuBQPTm2bupfw" points="[-15, -2, -250, 180]$[235, -182, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nZOAYLgMEeuBQPTm2bupfw" id="(0.5,0.6617063492063492)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nZOAYbgMEeuBQPTm2bupfw" id="(0.5,0.6617063492063492)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_nZY_gLgMEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_NAg5MLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_nZY_g7gMEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_nZY_hLgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_nZY_hbgMEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_nZY_hrgMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_nZY_gbgMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_nZYYcLgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_nZY_grgMEeuBQPTm2bupfw" points="[0, 0, 235, 0]$[-250, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nZa0sLgMEeuBQPTm2bupfw" id="(0.5,0.7609126984126984)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nZa0sbgMEeuBQPTm2bupfw" id="(0.5,0.7609126984126984)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_pbjEgLgMEeuBQPTm2bupfw" type="Message_SynchEdge" source="_NAg5MLgKEeuBQPTm2bupfw" target="_IrJbcLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_pbjEg7gMEeuBQPTm2bupfw" type="Message_SynchNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pbjEhLgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_pbjEhbgMEeuBQPTm2bupfw" type="Message_SynchStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pbjEhrgMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_pbjEgbgMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_pbcW0LgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pbjEgrgMEeuBQPTm2bupfw" points="[-15, -14, -250, 60]$[235, -74, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pbxuALgMEeuBQPTm2bupfw" id="(0.5,0.8204365079365078)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pbyVELgMEeuBQPTm2bupfw" id="(0.5,0.8204365079365079)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_pb9UMLgMEeuBQPTm2bupfw" type="Message_ReplyEdge" source="_IrJbcLgKEeuBQPTm2bupfw" target="_NAg5MLgKEeuBQPTm2bupfw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_pb9UM7gMEeuBQPTm2bupfw" type="Message_ReplyNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pb9UNLgMEeuBQPTm2bupfw" x="1" y="-13"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_pb9UNbgMEeuBQPTm2bupfw" type="Message_ReplyStereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pb9UNrgMEeuBQPTm2bupfw" x="1" y="-33"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_pb9UMbgMEeuBQPTm2bupfw"/>
+      <element xmi:type="uml:Message" href="Cloud%20sequences.uml#_pb8tILgMEeuBQPTm2bupfw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pb9UMrgMEeuBQPTm2bupfw" points="[0, 0, 235, 0]$[-250, 0, -15, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pb-iULgMEeuBQPTm2bupfw" id="(0.5,0.8799603174603174)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_pb-iUbgMEeuBQPTm2bupfw" id="(0.5,0.8799603174603174)"/>
+    </edges>
+  </notation:Diagram>
+</xmi:XMI>
