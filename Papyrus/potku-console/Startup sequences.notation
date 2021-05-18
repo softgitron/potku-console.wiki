@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_HPFaALfyEeusSrbakmCrlA" type="PapyrusUMLSequenceDiagram" name="Automatic service start without authentication" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_HPFaAbfyEeusSrbakmCrlA" type="Interaction_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_HPFaArfyEeusSrbakmCrlA" type="Interaction_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_HPFaA7fyEeusSrbakmCrlA" type="Interaction_SubfragmentCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HPFaBLfyEeusSrbakmCrlA"/>
+    </children>
+    <element xmi:type="uml:Interaction" href="Startup%20sequences.uml#_9ce3gLfxEeusSrbakmCrlA"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HPFaBbfyEeusSrbakmCrlA"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_HPFaBrfyEeusSrbakmCrlA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_HPFaB7fyEeusSrbakmCrlA"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_HPFaCLfyEeusSrbakmCrlA" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+    <owner xmi:type="uml:Model" href="Startup%20sequences.uml#_j1Rz0LfxEeusSrbakmCrlA"/>
+  </styles>
+  <element xmi:type="uml:Interaction" href="Startup%20sequences.uml#_9ce3gLfxEeusSrbakmCrlA"/>
+</notation:Diagram>
