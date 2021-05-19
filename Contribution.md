@@ -30,6 +30,8 @@ If you want to work on an existing issue, feel free to do so. However, when maki
 
 To make sure your pull request will get approved, make sure it fulfills all the [qualities of a good pull request.](#the-qualities-of-a-good-pull-request) The pull request will be merged if it is [approved.](#getting-a-pull-request-approved)
 
+Commit messages should adhere to the general guidelines found [here.](https://gist.github.com/turbo/efb8d57c145e00dc38907f9526b60f17)
+
 ---
 
 ## Contributing code with no existing issue
