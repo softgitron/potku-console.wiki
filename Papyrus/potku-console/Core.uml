@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ActionLanguage="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ">
+  <uml:Model xmi:id="_WRpWALi9Eeu9Cf5FR3GLmQ" name="Core">
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_WTLnELi9Eeu9Cf5FR3GLmQ">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:StateMachine" xmi:id="_WSHQELi9Eeu9Cf5FR3GLmQ" name="Core state maschine" visibility="public">
+      <region xmi:type="uml:Region" xmi:id="_WSeccLi9Eeu9Cf5FR3GLmQ" name="Region1">
+        <transition xmi:type="uml:Transition" xmi:id="_4xc8oLi-Eeu9Cf5FR3GLmQ" source="_pWoC0Li9Eeu9Cf5FR3GLmQ" target="_2zlXMLi9Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_JEXxgLi_Eeu9Cf5FR3GLmQ" source="_2zlXMLi9Eeu9Cf5FR3GLmQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_J4OQULi_Eeu9Cf5FR3GLmQ" source="_BFQbULi-Eeu9Cf5FR3GLmQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_LFDP0Li_Eeu9Cf5FR3GLmQ" source="_e4ezgLi-Eeu9Cf5FR3GLmQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_MzThYLi_Eeu9Cf5FR3GLmQ" source="_Pk1qULi-Eeu9Cf5FR3GLmQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_W94fALi_Eeu9Cf5FR3GLmQ" source="_tyFsELi-Eeu9Cf5FR3GLmQ" target="_PAaSILi_Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_124hkLjBEeugWagymeh4HQ" source="_PAaSILi_Eeu9Cf5FR3GLmQ" target="_1GYuMLjAEeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_7xvhALjCEeuBSu32ENQvUQ" source="_Pk1qULi-Eeu9Cf5FR3GLmQ" target="_Qumx8LjCEeugWagymeh4HQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_ISHb4LjEEeuBSu32ENQvUQ" source="_Qumx8LjCEeugWagymeh4HQ" target="__sv-ALjCEeuBSu32ENQvUQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_I5SJkLjEEeuBSu32ENQvUQ" source="__sv-ALjCEeuBSu32ENQvUQ" target="_adNIwLjDEeuBSu32ENQvUQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_JeDqkLjEEeuBSu32ENQvUQ" source="_adNIwLjDEeuBSu32ENQvUQ" target="_FBcVULjEEeuBSu32ENQvUQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_gAzewLjEEeuBSu32ENQvUQ" source="_tyFsELi-Eeu9Cf5FR3GLmQ" target="_adNIwLjDEeuBSu32ENQvUQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_kUHuELjEEeuBSu32ENQvUQ" source="_FBcVULjEEeuBSu32ENQvUQ" target="_PAaSILi_Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_ParkkLjFEeuBSu32ENQvUQ" source="_Qumx8LjCEeugWagymeh4HQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_QBbbgLjFEeuBSu32ENQvUQ" source="__sv-ALjCEeuBSu32ENQvUQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_TFBIULjFEeuBSu32ENQvUQ" source="_adNIwLjDEeuBSu32ENQvUQ" target="_tyFsELi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_WJ-HELjFEeuBSu32ENQvUQ" source="_FBcVULjEEeuBSu32ENQvUQ" target="_2zlXMLi9Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_e17xoLjFEeuBSu32ENQvUQ" source="_2zlXMLi9Eeu9Cf5FR3GLmQ" target="_e4ezgLi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_fiFtALjFEeuBSu32ENQvUQ" source="_e4ezgLi-Eeu9Cf5FR3GLmQ" target="_BFQbULi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_g1tRALjFEeuBSu32ENQvUQ" source="_BFQbULi-Eeu9Cf5FR3GLmQ" target="_Pk1qULi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_iKZzELjFEeuBSu32ENQvUQ" source="_Pk1qULi-Eeu9Cf5FR3GLmQ" target="_BFQbULi-Eeu9Cf5FR3GLmQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_zLbrILjFEeuBSu32ENQvUQ" source="_FBcVULjEEeuBSu32ENQvUQ" target="_krFAELjFEeuBSu32ENQvUQ"/>
+        <transition xmi:type="uml:Transition" xmi:id="_zuJ9sLjFEeuBSu32ENQvUQ" source="_krFAELjFEeuBSu32ENQvUQ" target="_FBcVULjEEeuBSu32ENQvUQ"/>
+        <subvertex xmi:type="uml:Pseudostate" xmi:id="_pWoC0Li9Eeu9Cf5FR3GLmQ" name="Uninitialized"/>
+        <subvertex xmi:type="uml:State" xmi:id="_2zlXMLi9Eeu9Cf5FR3GLmQ" name="Server starting"/>
+        <subvertex xmi:type="uml:State" xmi:id="_BFQbULi-Eeu9Cf5FR3GLmQ" name="Service configuring"/>
+        <subvertex xmi:type="uml:State" xmi:id="_Pk1qULi-Eeu9Cf5FR3GLmQ" name="Started"/>
+        <subvertex xmi:type="uml:State" xmi:id="_e4ezgLi-Eeu9Cf5FR3GLmQ" name="DNS configuring"/>
+        <subvertex xmi:type="uml:State" xmi:id="_tyFsELi-Eeu9Cf5FR3GLmQ" name="Error"/>
+        <subvertex xmi:type="uml:State" xmi:id="_PAaSILi_Eeu9Cf5FR3GLmQ" name="Terminating server"/>
+        <subvertex xmi:type="uml:Pseudostate" xmi:id="_1GYuMLjAEeu9Cf5FR3GLmQ" name="Resource deleted" kind="terminate"/>
+        <subvertex xmi:type="uml:State" xmi:id="_Qumx8LjCEeugWagymeh4HQ" name="Service stopping">
+          <ownedComment xmi:type="uml:Comment" xmi:id="_WAHu4LjCEeugWagymeh4HQ">
+            <body>Service stopping</body>
+          </ownedComment>
+        </subvertex>
+        <subvertex xmi:type="uml:State" xmi:id="__sv-ALjCEeuBSu32ENQvUQ" name="Configuring DNS"/>
+        <subvertex xmi:type="uml:State" xmi:id="_adNIwLjDEeuBSu32ENQvUQ" name="Server stopping"/>
+        <subvertex xmi:type="uml:State" xmi:id="_FBcVULjEEeuBSu32ENQvUQ" name="Stopped"/>
+        <subvertex xmi:type="uml:State" xmi:id="_krFAELjFEeuBSu32ENQvUQ" name="Server reconfiguring"/>
+      </region>
+    </packagedElement>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_-vLUwLi9Eeu9Cf5FR3GLmQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-vMi4Li9Eeu9Cf5FR3GLmQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+    </profileApplication>
+  </uml:Model>
+  <ActionLanguage:TextualRepresentation xmi:id="_WCVVYLjCEeugWagymeh4HQ" base_Comment="_WAHu4LjCEeugWagymeh4HQ" language="org.eclipse.papyrus.uml.textedit.state.xtext.UmlState"/>
+</xmi:XMI>
