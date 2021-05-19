@@ -36,9 +36,6 @@ Necessary data is expected to be readble from the module, such as the name.
 - Message ID
 	- Unique message identifier
 	- Prevents accidental execution of unintended repeat commands
-- Command ID
-	- Identifies the command used to send the data
-	- Used in detecting if a module tries sending invalid data
 - Halt flag
 	- Tells if the sending process has halted until a response is recieved
 - REST compatability flag
