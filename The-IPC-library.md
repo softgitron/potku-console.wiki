@@ -1,16 +1,10 @@
 ## General
 
-For reasons of modularity, security and availability, all modules of the project have been decided to have their own dedicated processes.
-To avoid writing a complete IPC suite for each module separately, a dedicated IPC library will be created.
-The aim of the library is to standardize all communication between the modules, regardless of the type of data being sent.
-The modules can merely use a simple command from the library, attach the relevant data and it will go where it's supposed to go swiftly and reliably.
+For reasons of modularity, security and availability, all modules of the project have been decided to have their own dedicated processes. To avoid writing a complete IPC suite for each module separately, a dedicated IPC library will be created. The aim of the library is to standardize all communication between the modules, regardless of the type of data being sent. The modules can merely use a simple command from the library, attach the relevant data and it will go where it's supposed to go swiftly and reliably.
 
-The actual IPC data transfer will be done using Unix Domain Sockets.
-Sockets were decided to be the ideal fit for the project due to their TCP-style compatability and high data throughput.
-As such, modules could be able to be placed behind a TCP-communication on a different server with minimal code rewrites.
+The actual IPC data transfer will be done using Unix Domain Sockets. Sockets were decided to be the ideal fit for the project due to their TCP-style compatability and high data throughput. As such, modules could be able to be placed behind a TCP-communication on a different server with minimal code rewrites.
 
-All data transferred from one module to another is expected to be in the standard core API format.
-As such, all data should be sent and received through the commands provided by the library instead of direct socket access.
+All data transferred from one module to another is expected to be in the standard core API format. As such, all data should be sent and received through the commands provided by the library instead of direct socket access.
 
 TODO: List requirements
 - a separate command for each call
@@ -25,9 +19,9 @@ TODO: List requirements
 
 ### Control layer
 
-This is the outermost layer and holds all the data necessary to ensure the message is sent and received properly by the correct parties.
-All information in the control layer will be automatically inserted by the library itself with no module interaction. 
+This is the outermost layer and holds all the data necessary to ensure the message is sent and received properly by the correct parties. All information in the control layer will be automatically inserted by the library itself with no module interaction. 
 Necessary data is expected to be readble from the module, such as the name.
+
 This layer is generated each time a message is sent between the modules.
 
 - Session control header
@@ -59,8 +53,9 @@ This layer is generated each time a message is sent between the modules.
 
 ### Packaging layer
 
-TODO: Depends heavily on the initial core API specification
-WIP: Wraps the data in the standard API format
+This layer will handle the core API formatting
+
+TODO: Link to the core API specification for details once it's ready
 
 - http response code
 - http headers
@@ -69,15 +64,15 @@ WIP: Wraps the data in the standard API format
 
 ### Data container
 
-The last message layer will simply contain arbitrary data in whatever format the sending module has decided.
+The last message layer will simply contain arbitrary data in whatever format the sending module has decided. It can be anything from complete JSON files to simple IP-addresses as strings. The library is not concerned with the data located here and does not touch or process it in any way.
 
-## Usage
+## Library usage inside modules
 
 ### Startup
 
 On module initialization, a socket will be opened by the core specifically for the started module.
 
-### Recieving messages
+### Receiving messages
 
 TODO
 
