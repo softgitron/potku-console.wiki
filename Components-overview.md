@@ -1,4 +1,4 @@
-A brief overview of the scope for each seperate module. More detailed technical documentation will be found in dedicated files for each component as the planning progresses.
+A brief overview of the scope for each seperate module. All communication between the modules will be done through the core using its standardized API interface. More detailed technical documentation will be found in dedicated files for each component as the planning progresses.
 
 ### Core module
 
