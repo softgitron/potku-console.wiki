@@ -1,6 +1,6 @@
 # Contributing to the project
 
-This is a small hobby project maintained by a group of friends and currently not marketed in any way, so first of all, congratulations and heartfelt thanks on finding such an obscure piece of software and on top of that, wanting to contribute.
+This is a small hobby project maintained by a group of friends and not actively promoted in any way, so first of all, congratulations and heartfelt thanks on finding such an obscure piece of software and on top of that, wanting to contribute.
 
 **Before proceeding any further make sure you follow the [code of conduct](https://github.com/softgitron/potku-console/wiki/Code-of-conduct) in all your contributions.**
 
