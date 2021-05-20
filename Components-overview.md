@@ -1,16 +1,17 @@
 A brief overview of the scope for each seperate module. More detailed technical documentation will be found in dedicated files for each component as the planning progresses.
 
-### Core
+### Core module
 
 - Facilitates communication between the modules
 - Handles (almost) the whole state of the application
 - Handles database access and general permission checks
-- Processes commands from internal IPC API
+- Processes commands from internal the IPC API
 
-### REST
+### REST API module
 
 - Custom component that handles REST calls
-- Converts REST calls into standard IPC calls
+- Acts as a buffer between the internet and the core
+- Translates the recieved data into the standard core API format
 
 ### Cloud modules
 
