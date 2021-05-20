@@ -10,7 +10,7 @@ Sockets were decided to be the ideal fit for the project due to their TCP-style 
 As such, modules could be able to be placed behind a TCP-communication on a different server with minimal code rewrites.
 
 All data transferred from one module to another is expected to be in the standard core API format.
-As such, all data should be transferred through the commands provided by the library instead of direct socket access.
+As such, all data should be sent and received through the commands provided by the library instead of direct socket access.
 
 TODO: List requirements
 - a separate command for each call
