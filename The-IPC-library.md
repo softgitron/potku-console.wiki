@@ -59,7 +59,7 @@ This layer is generated each time a message is sent between the modules.
 
 ### Packaging layer
 
-TODO: Depends heavily on the initial胏ore API specification
+TODO: Depends heavily on the initial core API specification
 WIP: Wraps the data in the standard API format
 
 - http response code
