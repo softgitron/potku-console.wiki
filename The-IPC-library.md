@@ -12,7 +12,7 @@ TODO: List requirements
 - core API related documentation
 - TODO: add more requirements
 
-## Communication protocol
+## The communication protocol
 
 - TODO: define why separate layers are necessary
 - TODO: define how and why each layer formats data
@@ -66,7 +66,7 @@ TODO: Link to the core API specification for details once it's ready
 
 The last message layer will simply contain arbitrary data in whatever format the sending module has decided. It can be anything from complete JSON files to simple IP-addresses as strings. The library is not concerned with the data located here and does not touch or process it in any way.
 
-## Library usage inside modules
+## Using the library in the modules
 
 ### Startup
 
