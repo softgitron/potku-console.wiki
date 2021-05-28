@@ -2,7 +2,7 @@
 <notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_WSfqkLi9Eeu9Cf5FR3GLmQ" type="PapyrusUMLStateMachineDiagram" name="Core state maschine" measurementUnit="Pixel">
   <children xmi:type="notation:Shape" xmi:id="_WSfqkbi9Eeu9Cf5FR3GLmQ" type="StateMachine_Shape">
     <children xmi:type="notation:DecorationNode" xmi:id="_WSfqkri9Eeu9Cf5FR3GLmQ" type="StateMachine_NameLabel">
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqk7i9Eeu9Cf5FR3GLmQ" width="1489" height="19"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqk7i9Eeu9Cf5FR3GLmQ" width="1672" height="19"/>
     </children>
     <children xmi:type="notation:BasicCompartment" xmi:id="_WSfqlLi9Eeu9Cf5FR3GLmQ" type="StateMachine_RegionCompartment">
       <children xmi:type="notation:Shape" xmi:id="_WSfqlbi9Eeu9Cf5FR3GLmQ" type="Region_Shape">
@@ -154,16 +154,16 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqmbi9Eeu9Cf5FR3GLmQ"/>
         </children>
         <element xmi:type="uml:Region" href="Core.uml#_WSeccLi9Eeu9Cf5FR3GLmQ"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqmri9Eeu9Cf5FR3GLmQ" width="1489" height="825"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqmri9Eeu9Cf5FR3GLmQ" width="1672" height="825"/>
       </children>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqm7i9Eeu9Cf5FR3GLmQ" y="19" width="1489" height="825"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqm7i9Eeu9Cf5FR3GLmQ" y="19" width="1672" height="825"/>
     </children>
     <children xmi:type="notation:BasicCompartment" xmi:id="_WUtRELi9Eeu9Cf5FR3GLmQ" type="compartment_shape_display">
       <styles xmi:type="notation:TitleStyle" xmi:id="_WUtREbi9Eeu9Cf5FR3GLmQ"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WUtREri9Eeu9Cf5FR3GLmQ"/>
     </children>
     <element xmi:type="uml:StateMachine" href="Core.uml#_WSHQELi9Eeu9Cf5FR3GLmQ"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqnLi9Eeu9Cf5FR3GLmQ" x="30" y="30" width="1489" height="844"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WSfqnLi9Eeu9Cf5FR3GLmQ" x="30" y="30" width="1672" height="844"/>
   </children>
   <styles xmi:type="notation:StringValueStyle" xmi:id="_WSfqnbi9Eeu9Cf5FR3GLmQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
   <styles xmi:type="notation:DiagramStyle" xmi:id="_WSfqnri9Eeu9Cf5FR3GLmQ"/>

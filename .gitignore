@@ -1,1 +1,3 @@
 Papyrus/.metadata/
+# Ignore dia special files
+*~
