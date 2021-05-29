@@ -1,7 +1,10 @@
   * [[Home]]
   * Architecture
     * [[Components overview]]
-    * [[Core class diagram]]
+    * Diagrams
+      * Main diagrams
+        * [[Core class diagram]]
+        * [[Database diagram]]
     * [[IPC library|The IPC library]]
   * [[Code style]]
   * [[Contributing]]
