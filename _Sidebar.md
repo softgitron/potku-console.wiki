@@ -1,16 +1,25 @@
-- [[Home]]
-- [[API documentation]]
-- <details><summary>Architecture</summary>
-
-  - [[Components overview]]
-  - Diagrams
-    - Main diagrams
-      - [[Core class diagram]]
-      - [[Database diagram]]
-  - [[External libraries]]
-  - [[IPC library|The IPC library]]
-  </details>
-
-- [[Code style]]
-- [[Contributing]]
-- [[Code of conduct]]
+<ul>
+  <li>[[Home]]</li>
+  <li>[[API documentation]]</li>
+  <li>
+    <details>
+      <summary>Architecture</summary>
+      <ul>
+        <li>[[Components overview]]</li>
+        <li>Diagrams
+          <ul>
+            <li>Main diagrams</li>
+            <ul>
+              <li>[[Core class diagram]]</li>
+              <li>[[Database diagram]]</li>
+            </ul>
+          </ul>
+        <li>[[External libraries]]</li>
+        <li>[[IPC library|The IPC library]]</li>
+      </ul>
+    </details>
+  </li>
+  <li>[[Code style]]</li>
+  <li>[[Contributing]]</li>
+  <li>[[Code of conduct]]</li>
+</ul>
