@@ -2,7 +2,7 @@
   <li>[[Home]]</li>
   <li>[[API documentation]]</li>
   <li>
-    <details>
+    <details style="margin-bottom:0px;">
       <summary>Architecture</summary>
       <ul>
         <li>[[Components overview]]</li>
